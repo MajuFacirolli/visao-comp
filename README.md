@@ -38,7 +38,7 @@ pip install -r requirements.txt
 ### 3. Execute o aplicativo
 
 ```bash
-streamlit run app.py
+python -m streamlit run app.py
 ```
 
 O navegador abrirá automaticamente em `http://localhost:8501`.
@@ -57,21 +57,6 @@ O navegador abrirá automaticamente em `http://localhost:8501`.
 | **Black-hat** | Captura manchas de ferrugem escura (oxidação intensa) |
 | **Gradiente morfológico** | Realça bordas das regiões detectadas |
 
----
-
-## Parâmetros Ajustáveis (sidebar)
-
-| Parâmetro | Descrição |
-|-----------|-----------|
-| H mín/máx HSV | Faixas de matiz para cada tom de ferrugem |
-| Saturação mínima | Filtra pixels pouco saturados |
-| Brilho mínimo | Filtra pixels muito escuros (sombras) |
-| Canal 'a' e 'b' LAB | Limiar para detecção no espaço LAB |
-| Kernel morfológico | Tamanho do elemento estruturante |
-| Área mínima | Remove fragmentos menores que N pixels² |
-| Saturação máx. metal | Calibra a detecção do parafuso |
-
----
 
 ## Tecnologias Utilizadas
 
