@@ -1,5 +1,7 @@
 # Detector de Ferrugem em Parafusos
 
+
+
 O sistema recebe uma imagem de um parafuso e:
 
 1. **Detecta automaticamente** as regiões com ferrugem
@@ -13,6 +15,10 @@ O sistema recebe uma imagem de um parafuso e:
 | 5 – 20%     | Pouca         |
 | 20 – 50%    | Moderada      |
 | > 50%       | Severa        |
+
+---
+
+![Demonstração do sistema](foto_demonstracao.png)
 
 ---
 
